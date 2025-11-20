@@ -21,8 +21,8 @@ html, body{
 .hero3{
     height: 100%;
     background-image:
-    radial-gradient(rgba(45, 86, 104, 1.0), rgba(113, 44, 158, 1.0)),
-    url("https://upload.wikimedia.org/wikipedia/commons/9/90/Hapus_Mango.jpg")
+    radial-gradient(circle at center, rgba(113, 44, 158, 1.0), transparent),
+    url("https://upload.wikimedia.org/wikipedia/commons/9/90/Hapus_Mango.jpg");
 }
 
 h1 {font-size: 5.61rem;}
